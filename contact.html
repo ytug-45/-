@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь - FromSoftware</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="has-background-dark">
+    <!-- Навигация -->
+    <nav class="navbar is-dark is-fixed-top" role="navigation">
+        <div class="container">
+            <div class="navbar-brand">
+                <a class="navbar-item" href="index.html">
+                    <span class="icon has-text-warning">
+                        <i class="fas fa-gamepad fa-lg"></i>
+                    </span>
+                    <span class="has-text-warning has-text-weight-bold ml-2">FromSoftware</span>
+                </a>
+            </div>
+            <div class="navbar-menu">
+                <div class="navbar-end">
+                    <a class="navbar-item" href="index.html">
+                        <span class="icon"><i class="fas fa-home"></i></span>
+                        <span class="ml-1">Главная</span>
+                    </a>
+                    <a class="navbar-item" href="about.html">
+                        <span class="icon"><i class="fas fa-info-circle"></i></span>
+                        <span class="ml-1">О компании</span>
+                    </a>
+                    <a class="navbar-item" href="products.html">
+                        <span class="icon"><i class="fas fa-gamepad"></i></span>
+                        <span class="ml-1">Товары</span>
+                    </a>
+                    <a class="navbar-item" href="team.html">
+                        <span class="icon"><i class="fas fa-users"></i></span>
+                        <span class="ml-1">Команда</span>
+                    </a>
+                    <a class="navbar-item" href="contact.html">
+                        <span class="icon"><i class="fas fa-envelope"></i></span>
+                        <span class="ml-1">Обратная связь</span>
+                    </a>
+                    <a class="navbar-item" href="privacy.html">
+                        <span class="icon"><i class="fas fa-shield-alt"></i></span>
+                        <span class="ml-1">Политика</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="hero is-dark is-medium">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-warning">Обратная связь</h1>
+                <p class="subtitle is-4 has-text-white">Свяжитесь с нами</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <section class="section has-background-dark">
+        <div class="container">
+            <div class="columns">
+                <!-- Форма обратной связи -->
+                <div class="column is-7">
+                    <div class="box has-background-grey-dark">
+                        <h2 class="title is-3 has-text-warning mb-5">Отправить сообщение</h2>
+                        <form>
+                            <div class="field">
+                                <label class="label has-text-warning">Ваше имя</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="text" placeholder="Иван Иванов" required>
+                                    <span class="icon is-left">
+                                        <i class="fas fa-user"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label class="label has-text-warning">Email</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="email" placeholder="example@email.com" required>
+                                    <span class="icon is-left">
+                                        <i class="fas fa-envelope"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label class="label has-text-warning">Тема обращения</label>
+                                <div class="control has-icons-left">
+                                    <div class="select is-fullwidth">
+                                        <select required>
+                                            <option value="">Выберите тему</option>
+                                            <option value="support">Техническая поддержка</option>
+                                            <option value="feedback">Отзыв о игре</option>
+                                            <option value="career">Карьера</option>
+                                            <option value="press">Пресса</option>
+                                            <option value="partnership">Партнерство</option>
+                                            <option value="other">Другое</option>
+                                        </select>
+                                    </div>
+                                    <span class="icon is-left">
+                                        <i class="fas fa-list"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label class="label has-text-warning">Сообщение</label>
+                                <div class="control">
+                                    <textarea class="textarea" placeholder="Ваше сообщение..." rows="6" required></textarea>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <div class="control">
+                                    <label class="checkbox has-text-white">
+                                        <input type="checkbox" required>
+                                        Я согласен с <a href="privacy.html" class="has-text-warning">политикой конфиденциальности</a>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <div class="control">
+                                    <button type="submit" class="button is-warning is-large is-fullwidth">
+                                        <span class="icon">
+                                            <i class="fas fa-paper-plane"></i>
+                                        </span>
+                                        <span>Отправить сообщение</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Контактная информация -->
+                <div class="column is-5">
+                    <div class="box has-background-grey-dark">
+                        <h2 class="title is-3 has-text-warning mb-5">Контактная информация</h2>
+                        
+                        <div class="box has-background-dark mb-4">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon is-large has-text-warning">
+                                        <i class="fas fa-map-marker-alt fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <h4 class="title is-5 has-text-warning">Адрес офиса</h4>
+                                    <p class="has-text-white">
+                                        〒151-0053<br>
+                                        Токио, Сибуя-ку, Ёёги 2-1-1<br>
+                                        Shinjuku MAYNDS Tower, 14F<br>
+                                        Япония
+                                    </p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="box has-background-dark mb-4">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon is-large has-text-warning">
+                                        <i class="fas fa-envelope fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <h4 class="title is-5 has-text-warning">Email</h4>
+                                    <p class="has-text-white">info@fromsoftware.jp</p>
+                                    <p class="has-text-white">support@fromsoftware.jp</p>
+                                    <p class="has-text-white">press@fromsoftware.jp</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="box has-background-dark mb-4">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon is-large has-text-warning">
+                                        <i class="fas fa-phone fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <h4 class="title is-5 has-text-warning">Телефон</h4>
+                                    <p class="has-text-white">+81-3-5333-8900</p>
+                                    <p class="has-text-white is-size-7">Пн-Пт: 9:00 - 18:00 (JST)</p>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="box has-background-dark">
+                            <article class="media">
+                                <div class="media-left">
+                                    <span class="icon is-large has-text-warning">
+                                        <i class="fas fa-globe fa-2x"></i>
+                                    </span>
+                                </div>
+                                <div class="media-content">
+                                    <h4 class="title is-5 has-text-warning">Социальные сети</h4>
+                                    <div class="buttons">
+                                        <button class="button is-dark">
+                                            <span class="icon"><i class="fab fa-twitter"></i></span>
+                                            <span>Twitter</span>
+                                        </button>
+                                        <button class="button is-dark">
+                                            <span class="icon"><i class="fab fa-youtube"></i></span>
+                                            <span>YouTube</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Часто задаваемые вопросы -->
+    <section class="section has-background-dark">
+        <div class="container">
+            <h2 class="title is-2 has-text-warning has-text-centered mb-6">Часто задаваемые вопросы</h2>
+            <div class="columns is-multiline">
+                <div class="column is-6">
+                    <div class="box has-background-grey-dark">
+                        <h4 class="title is-5 has-text-warning">Как получить техподдержку?</h4>
+                        <p class="has-text-white">
+                            Вы можете заполнить форму выше, выбрав "Техническая поддержка" в теме обращения, 
+                            или написать напрямую на support@fromsoftware.jp
+                        </p>
+                    </div>
+                </div>
+
+                <div class="column is-6">
+                    <div class="box has-background-grey-dark">
+                        <h4 class="title is-5 has-text-warning">Где купить ваши игры?</h4>
+                        <p class="has-text-white">
+                            Наши игры доступны в Steam, PlayStation Store, Xbox Store и других крупных 
+                            цифровых магазинах.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="column is-6">
+                    <div class="box has-background-grey-dark">
+                        <h4 class="title is-5 has-text-warning">Как устроиться на работу?</h4>
+                        <p class="has-text-white">
+                            Выберите тему "Карьера" в форме обратной связи и приложите ссылку на ваше портфолио 
+                            или резюме.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="column is-6">
+                    <div class="box has-background-grey-dark">
+                        <h4 class="title is-5 has-text-warning">Сотрудничество для медиа?</h4>
+                        <p class="has-text-white">
+                            Для запросов от прессы и СМИ, пожалуйста, используйте адрес press@fromsoftware.jp 
+                            или заполните форму с темой "Пресса".
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer has-background-black">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-4">
+                    <h3 class="title is-5 has-text-warning">FromSoftware Inc.</h3>
+                    <p class="has-text-white">Японская компания-разработчик видеоигр, создающая уникальные игровые миры с 1986 года.</p>
+                </div>
+                <div class="column is-4">
+                    <h3 class="title is-5 has-text-warning">Навигация</h3>
+                    <ul>
+                        <li><a href="index.html" class="has-text-white">Главная</a></li>
+                        <li><a href="about.html" class="has-text-white">О компании</a></li>
+                        <li><a href="products.html" class="has-text-white">Товары</a></li>
+                        <li><a href="team.html" class="has-text-white">Команда</a></li>
+                    </ul>
+                </div>
+                <div class="column is-4">
+                    <h3 class="title is-5 has-text-warning">Контакты</h3>
+                    <p class="has-text-white">
+                        <span class="icon"><i class="fas fa-envelope"></i></span>
+                        info@fromsoftware.jp
+                    </p>
+                    <p class="has-text-white mt-2">
+                        <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+                        Токио, Япония
+                    </p>
+                </div>
+            </div>
+            <hr class="has-background-grey-dark">
+            <div class="has-text-centered">
+                <p class="has-text-white">&copy; 2024 FromSoftware Inc. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
